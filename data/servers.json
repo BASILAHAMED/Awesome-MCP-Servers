@@ -999,12 +999,12 @@
     {
       "name": "Agent Payment Node",
       "github_url": "https://github.com/nuanu-ai/agent-payment-node",
-      "description": "Local macOS CLI and stdio MCP payments with foreground owner approval for signing.",
+      "description": "Local macOS CLI and stdio MCP payments with an owner-set x402 policy and terminal approval for direct transfers.",
       "category": "Finance & Crypto",
       "language": "TypeScript",
       "maintainer": "nuanu-ai",
       "production_ready": false,
-      "notes": "Apple Silicon macOS and Node 24; foreground owner approval for signing. Tested with a local MCP protocol client (initialize, tools/list, apn_version); no GUI-client compatibility claim."
+      "notes": "Apple Silicon macOS and Node 24; an owner-set x402 policy and terminal approval for direct transfers. Tested with a local MCP protocol client (initialize, tools/list, apn_version); no GUI-client compatibility claim."
     }
   ],
   "categories": [
