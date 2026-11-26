@@ -90,7 +90,7 @@ MCP servers enable AI assistants to **access your data**, **execute tools**, and
 - [**mcp-server-stripe**](https://github.com/mcp/com.stripe/mcp) ⭐ 800 - Stripe payment processing and customer management
 - [**mcp-server-coinbase**](https://github.com/base/base-mcp) ⭐ 400 - Cryptocurrency prices and trading via Coinbase
 - [**mcp-server-stock**](https://github.com/financial-datasets/mcp-server) ⭐ 350 - Stock market prices and financial data
-- [**Agent Payment Node**](https://github.com/nuanu-ai/agent-payment-node)  - Local macOS CLI and stdio MCP payments with foreground owner approval for signing.
+- [**Agent Payment Node**](https://github.com/nuanu-ai/agent-payment-node)  - Local macOS CLI and stdio MCP payments with an owner-set x402 policy and terminal approval for direct transfers.
 
 ### 🎨 Creative & Media
 
