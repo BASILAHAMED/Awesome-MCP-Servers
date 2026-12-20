@@ -805,6 +805,16 @@
       "maintainer": "Anthropic",
       "last_updated": "2025-02-25",
       "production_ready": true
+    },
+    {
+      "name": "SealedIn MCP",
+      "github_url": "https://github.com/sealedin/sealedin.github.io/tree/main/mcp",
+      "description": "Privacy-focused MCP discovery: no registration, uncensored and abliterated models",
+      "category": "AI & LLMs",
+      "language": "JavaScript",
+      "maintainer": "SealedIn",
+      "production_ready": false,
+      "notes": "Free public Streamable HTTP discovery at https://sealedin-mcp.vercel.app/mcp. Node.js >=22 for local npm package sealedin-mcp. Inference is opt-in and prepaid."
     }
   ],
   "categories": [
