@@ -13,9 +13,9 @@ MCP servers enable AI assistants to **access your data**, **execute tools**, and
 
 ## 📊 Stats
 
-- **Total Servers**: 62+
+- **Total Servers**: 63+
 - **Categories**: 13
-- **Last Updated**: 2026-03-12
+- **Last Updated**: 2026-12-20
 - **Maintained by**: [Basil Ahamed](https://github.com/BASILAHAMED)
 
 ---
@@ -69,6 +69,8 @@ MCP servers enable AI assistants to **access your data**, **execute tools**, and
 - [**mcp-server-openai**](https://github.com/modelcontextprotocol/servers/tree/main/src/openai) ⭐ 1,500 - Direct OpenAI API access (GPT-4, DALL-E, Whisper)
 - [**mcp-server-anthropic**](https://github.com/modelcontextprotocol/servers/tree/main/src/anthropic) ⭐ 1,300 - Claude API integration with streaming
 - [**mcp-server-local-ai**](https://github.com/modelcontextprotocol/servers/tree/main/src/local-ai) ⭐ 1,100 - Run local LLMs via Ollama, LM Studio, LocalAI
+- [**SealedIn MCP**](https://github.com/sealedin/sealedin.github.io/tree/main/mcp) - Privacy-focused MCP discovery: no registration, uncensored and abliterated models
+
 
 ### 📊 Analytics & Monitoring
 
