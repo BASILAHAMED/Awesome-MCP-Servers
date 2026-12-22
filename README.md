@@ -13,9 +13,9 @@ MCP servers enable AI assistants to **access your data**, **execute tools**, and
 
 ## 📊 Stats
 
-- **Total Servers**: 62+
+- **Total Servers**: 63+
 - **Categories**: 13
-- **Last Updated**: 2026-03-12
+- **Last Updated**: 2026-12-22
 - **Maintained by**: [Basil Ahamed](https://github.com/BASILAHAMED)
 
 ---
@@ -72,6 +72,7 @@ MCP servers enable AI assistants to **access your data**, **execute tools**, and
 
 ### 📊 Analytics & Monitoring
 
+- [**NeoMundi Measurement MCP**](https://github.com/neomundi-io/neomundi-measurement-mcp)  - Measure AI responses and retrieve structured observations through the NeoMundi API
 - [**mcp-server-grafana**](https://github.com/modelcontextprotocol/servers/tree/main/src/grafana) ⭐ 600 - Query Grafana dashboards and metrics
 - [**mcp-server-prometheus**](https://github.com/modelcontextprotocol/servers/tree/main/src/prometheus) ⭐ 550 - Prometheus metrics querying and alerting
 - [**mcp-server-datadog**](https://github.com/modelcontextprotocol/servers/tree/main/src/datadog) ⭐ 450 - Datadog API integration for monitoring
