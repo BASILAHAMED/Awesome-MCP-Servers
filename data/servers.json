@@ -1,6 +1,21 @@
 {
   "servers": [
     {
+      "name": "NeoMundi Measurement MCP",
+      "github_url": "https://github.com/neomundi-io/neomundi-measurement-mcp",
+      "description": "Measure AI responses and retrieve structured observations through the NeoMundi API",
+      "category": "Analytics & Monitoring",
+      "stars": 0,
+      "language": "JavaScript",
+      "clients": [
+        "Claude Desktop"
+      ],
+      "setup_time": "5 min",
+      "maintainer": "NeoMundi",
+      "last_updated": "2026-12-14",
+      "production_ready": false
+    },
+    {
       "name": "mcp-server-filesystem",
       "github_url": "https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem",
       "description": "File system access for reading and writing files",
